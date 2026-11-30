@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T05:10:47.357251+00:00",
+  "generatedAt": "2026-11-30T05:12:57.507841+00:00",
   "repos": [
     {
       "key": "root",
@@ -9,11 +9,11 @@
       "url": "https://github.com/eclipse-xfsc/facis",
       "exists": true,
       "health": "green",
-      "lastCommitDate": "2026-11-28T05:10:34Z",
-      "daysSinceLastCommit": 0,
+      "lastCommitDate": "2026-11-29T05:10:47Z",
+      "daysSinceLastCommit": 1,
       "contributorCount": 11,
       "ciLastRunStatus": "pending",
-      "ciLastRunAt": "2026-11-29T05:09:54Z",
+      "ciLastRunAt": "2026-11-30T05:12:15Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -70,7 +70,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-10-13T17:02:48Z",
-      "daysSinceLastCommit": 46,
+      "daysSinceLastCommit": 47,
       "contributorCount": 13,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-11-06T14:44:58Z",
@@ -130,7 +130,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-08-03T17:00:52Z",
-      "daysSinceLastCommit": 117,
+      "daysSinceLastCommit": 118,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-07-01T19:35:09Z",
@@ -190,7 +190,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-11-27T12:14:59Z",
-      "daysSinceLastCommit": 1,
+      "daysSinceLastCommit": 2,
       "contributorCount": 8,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-11-27T17:57:34Z",
@@ -250,7 +250,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-06-08T11:05:16Z",
-      "daysSinceLastCommit": 173,
+      "daysSinceLastCommit": 174,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-06-08T11:05:18Z",
@@ -310,7 +310,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-04-13T11:43:50Z",
-      "daysSinceLastCommit": 229,
+      "daysSinceLastCommit": 230,
       "contributorCount": 2,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-04-13T11:43:52Z",
@@ -370,7 +370,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-11-18T22:15:37Z",
-      "daysSinceLastCommit": 10,
+      "daysSinceLastCommit": 11,
       "contributorCount": 6,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-11-23T06:36:11Z",
@@ -430,7 +430,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-11-02T07:37:43Z",
-      "daysSinceLastCommit": 26,
+      "daysSinceLastCommit": 27,
       "contributorCount": 5,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-11-02T07:37:48Z",
@@ -490,7 +490,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-02T12:18:30Z",
-      "daysSinceLastCommit": 57,
+      "daysSinceLastCommit": 58,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-11-01T00:10:18Z",
@@ -550,79 +550,66 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-11-27T16:41:23Z",
-      "daysSinceLastCommit": 1,
+      "daysSinceLastCommit": 2,
       "contributorCount": 8,
       "ciLastRunStatus": "failure",
-      "ciLastRunAt": "2026-11-28T21:12:17Z",
+      "ciLastRunAt": "2026-11-29T18:42:24Z",
       "currentlyFailingWorkflows": [
         "CI",
-        "Guard policy-hook proofs",
         "Eclipse Dash licence scan (Go)"
       ],
-      "ciRecentFailureCount": 9,
+      "ciRecentFailureCount": 7,
       "ciFailuresByDay": [
         0,
         0,
         0,
         0,
         0,
-        9,
+        7,
         0
       ],
       "failedRuns": [
         {
           "workflowName": "CI",
-          "branch": "feat/atls-gateway",
-          "date": "2026-11-28T21:12:17Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46190372436"
-        },
-        {
-          "workflowName": "Guard policy-hook proofs",
-          "branch": "feat/atls-gateway",
-          "date": "2026-11-28T21:12:17Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46190372132"
+          "branch": "feat/m3-closeout",
+          "date": "2026-11-29T18:42:24Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46296748065"
         },
         {
           "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "feat/atls-gateway",
-          "date": "2026-11-28T21:12:17Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46190371951"
+          "branch": "feat/m3-closeout",
+          "date": "2026-11-29T18:42:24Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46296747613"
         },
         {
           "workflowName": "CI",
-          "branch": "feat/atls-gateway",
-          "date": "2026-11-28T20:10:32Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46184989965"
-        },
-        {
-          "workflowName": "Token store",
-          "branch": "feat/atls-gateway",
-          "date": "2026-11-28T20:10:32Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46184989621"
+          "branch": "feat/attestation-modes",
+          "date": "2026-11-29T18:38:22Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46296377685"
         },
         {
           "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "feat/atls-gateway",
-          "date": "2026-11-28T20:10:32Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46184989422"
+          "branch": "feat/attestation-modes",
+          "date": "2026-11-29T18:38:22Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46296377248"
         },
         {
           "workflowName": "CI",
-          "branch": "feat/train-resolve",
-          "date": "2026-11-28T12:09:12Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46143235691"
+          "branch": "feat/m3-closeout",
+          "date": "2026-11-29T18:03:36Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46293046438"
         },
         {
           "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "feat/train-resolve",
-          "date": "2026-11-28T12:09:12Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46143235491"
+          "branch": "feat/m3-closeout",
+          "date": "2026-11-29T18:03:35Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46293045876"
         },
         {
           "workflowName": "CI",
-          "branch": "feat/train-trust-lists",
-          "date": "2026-11-28T12:09:09Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46143231626"
+          "branch": "feat/attestation-modes",
+          "date": "2026-11-29T17:58:40Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/46292571850"
         }
       ],
       "openIssueCount": 0,
@@ -652,9 +639,9 @@
           "sentiment": "neutral"
         },
         "ciRecentFailureCount": {
-          "previous": 10,
-          "current": 9,
-          "delta": -1,
+          "previous": 9,
+          "current": 7,
+          "delta": -2,
           "direction": "down",
           "sentiment": "good"
         }
