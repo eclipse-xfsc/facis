@@ -46,8 +46,8 @@ This repository is responsible for implementing the standarized templates/ bluep
 #### 3. Demonstrators
 | Demonstrators | Description | Repository Link |
 |-----|-------------|:-----------------:|
-| *AI challenge* | One aviation maintenance challenge, five open cases plus healthy seats. Two tool tracks. Every participant builds the complete five-agent workflow end to end with the tool of their choice. | [`eclipse-xfsc/demonstrators/ai-challenge`](https://github.com/eclipse-xfsc/facis/tree/main/Demonstrators/AI%20Challenge) |
-| *Zero Trust Demonstrators* | showes how Two Trust Zones interact through the TRAIN framework to securely exchange digital services between participants.  | [`eclipse-xfsc/demonstrators/zero-trust-demonstrators`](https://github.com/eclipse-xfsc/facis/tree/main/Demonstrators) |
+| *Zero Trust Demonstrators* | showes how Two Trust Zones interact through the TRAIN framework to securely exchange digital services between participants.  | [`eclipse-xfsc/demonstrators/zero-trust-demonstrators`](https://github.com/eclipse-xfsc/facis/tree/main/Demonstrators/Zero%20Trust%20Demonstrators) |
+| *Multi-Party SLA Demonstrator* |  Demonstrates the creation, negotiation, and management of multi-provider Service Level Agreements (SLAs) within a federated cloud environment. | [`eclipse-xfsc/demonstrators/multi-party-sla-demonstrator`](https://github.com/eclipse-xfsc/facis/tree/main/Demonstrators/Multi-Party%20SLA%20Demonstrator) |
 
 
 #### 4. Orchestration and Smart Deployment Tools
