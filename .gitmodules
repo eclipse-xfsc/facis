@@ -22,3 +22,6 @@
 [submodule "PoC/convoy-demonstrator/implementation"]
 	path = PoC/convoy-demonstrator/implementation
 	url = https://github.com/eclipse-xfsc/facis-poc-convoy-demonstrator.git
+[submodule "Demonstrators/Multi-Party SLA Demonstrator/implementation"]
+	path = Demonstrators/Multi-Party SLA Demonstrator/implementation
+	url = https://github.com/eclipse-xfsc/facis-multi-party-sla-demonstrator.git
