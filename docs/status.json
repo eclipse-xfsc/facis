@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T05:10:19.393273+00:00",
+  "generatedAt": "2026-12-07T05:12:35.689892+00:00",
   "repos": [
     {
       "key": "root",
@@ -9,11 +9,11 @@
       "url": "https://github.com/eclipse-xfsc/facis",
       "exists": true,
       "health": "green",
-      "lastCommitDate": "2026-12-05T05:10:13Z",
-      "daysSinceLastCommit": 0,
+      "lastCommitDate": "2026-12-06T05:10:19Z",
+      "daysSinceLastCommit": 1,
       "contributorCount": 11,
       "ciLastRunStatus": "pending",
-      "ciLastRunAt": "2026-12-06T05:09:35Z",
+      "ciLastRunAt": "2026-12-07T05:11:48Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -70,15 +70,15 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-13T17:02:48Z",
-      "daysSinceLastCommit": 53,
+      "daysSinceLastCommit": 54,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-01T00:43:56Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 2,
       "ciFailuresByDay": [
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -143,7 +143,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-08-03T17:00:52Z",
-      "daysSinceLastCommit": 124,
+      "daysSinceLastCommit": 125,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-07-01T19:35:09Z",
@@ -203,7 +203,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-12-02T16:39:31Z",
-      "daysSinceLastCommit": 3,
+      "daysSinceLastCommit": 4,
       "contributorCount": 8,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-12-04T21:00:23Z",
@@ -263,7 +263,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-06-08T11:05:16Z",
-      "daysSinceLastCommit": 180,
+      "daysSinceLastCommit": 181,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-06-08T11:05:18Z",
@@ -323,7 +323,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-04-13T11:43:50Z",
-      "daysSinceLastCommit": 236,
+      "daysSinceLastCommit": 237,
       "contributorCount": 2,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-04-13T11:43:52Z",
@@ -383,7 +383,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-11-18T22:15:37Z",
-      "daysSinceLastCommit": 17,
+      "daysSinceLastCommit": 18,
       "contributorCount": 6,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-11-30T06:37:58Z",
@@ -442,25 +442,104 @@
       "url": "https://github.com/eclipse-xfsc/smartdeployment",
       "exists": true,
       "health": "red",
-      "lastCommitDate": "2026-12-03T11:51:23Z",
-      "daysSinceLastCommit": 2,
+      "lastCommitDate": "2026-12-06T23:07:50Z",
+      "daysSinceLastCommit": 0,
       "contributorCount": 5,
       "ciLastRunStatus": "failure",
-      "ciLastRunAt": "2026-12-05T09:41:25Z",
+      "ciLastRunAt": "2026-12-06T23:07:53Z",
       "currentlyFailingWorkflows": [
-        "ESB OCM W-Stack checks"
+        "ESB OCM W-Stack checks",
+        "ESB OCM live BDD"
       ],
-      "ciRecentFailureCount": 6,
+      "ciRecentFailureCount": 19,
       "ciFailuresByDay": [
-        0,
         0,
         0,
         0,
         5,
         1,
+        13,
         0
       ],
       "failedRuns": [
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "main",
+          "date": "2026-12-06T23:07:53Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47714312055"
+        },
+        {
+          "workflowName": "ESB OCM live BDD",
+          "branch": "main",
+          "date": "2026-12-06T23:07:53Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47714312033"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "docs/esb-browser-rehearsal-67",
+          "date": "2026-12-06T22:41:59Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47711673930"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "docs/esb-browser-rehearsal-67",
+          "date": "2026-12-06T22:35:00Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47710977211"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "main",
+          "date": "2026-12-06T20:33:41Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47698395960"
+        },
+        {
+          "workflowName": "ESB OCM live BDD",
+          "branch": "main",
+          "date": "2026-12-06T20:33:41Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47698395893"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "docs/cr01-evidence-and-operator-guide-62",
+          "date": "2026-12-06T20:07:00Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47695586375"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "docs/cr01-evidence-and-operator-guide-62",
+          "date": "2026-12-06T19:38:20Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47692672822"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "docs/cr01-evidence-and-operator-guide-62",
+          "date": "2026-12-06T18:47:04Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47687368662"
+        },
+        {
+          "workflowName": "ESB OCM live BDD",
+          "branch": "main",
+          "date": "2026-12-06T16:38:52Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47674306108"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "main",
+          "date": "2026-12-06T16:38:52Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47674306025"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "codex/esb-cr01-functional-review-20261204",
+          "date": "2026-12-06T15:27:19Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47667014976"
+        },
+        {
+          "workflowName": "ESB OCM W-Stack checks",
+          "branch": "codex/esb-cr01-functional-review-20261204",
+          "date": "2026-12-06T15:06:58Z",
+          "url": "https://github.com/eclipse-xfsc/smartdeployment/actions/runs/47664911208"
+        },
         {
           "workflowName": "ESB OCM W-Stack checks",
           "branch": "codex/esb-cr01-functional-review-20261204",
@@ -499,7 +578,7 @@
         }
       ],
       "openIssueCount": 0,
-      "openHumanPRCount": 3,
+      "openHumanPRCount": 0,
       "needsReviewPRCount": 0,
       "releaseCount": 0,
       "latestRelease": null,
@@ -525,9 +604,9 @@
           "sentiment": "neutral"
         },
         "ciRecentFailureCount": {
-          "previous": 5,
-          "current": 6,
-          "delta": 1,
+          "previous": 6,
+          "current": 19,
+          "delta": 13,
           "direction": "up",
           "sentiment": "bad"
         }
@@ -542,15 +621,15 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-02T12:18:30Z",
-      "daysSinceLastCommit": 64,
+      "daysSinceLastCommit": 65,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-01T00:10:16Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 2,
       "ciFailuresByDay": [
-        0,
         2,
+        0,
         0,
         0,
         0,
@@ -615,7 +694,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-11-30T12:47:23Z",
-      "daysSinceLastCommit": 5,
+      "daysSinceLastCommit": 6,
       "contributorCount": 8,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-04T23:12:50Z",
@@ -624,9 +703,9 @@
       "ciFailuresByDay": [
         0,
         0,
+        4,
+        4,
         0,
-        4,
-        4,
         0,
         0
       ],
