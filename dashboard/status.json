@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:11:29.661317+00:00",
+  "generatedAt": "2026-12-09T05:13:31.267456+00:00",
   "repos": [
     {
       "key": "root",
@@ -9,11 +9,11 @@
       "url": "https://github.com/eclipse-xfsc/facis",
       "exists": true,
       "health": "green",
-      "lastCommitDate": "2026-12-07T05:12:35Z",
+      "lastCommitDate": "2026-12-09T04:04:15Z",
       "daysSinceLastCommit": 0,
       "contributorCount": 11,
       "ciLastRunStatus": "pending",
-      "ciLastRunAt": "2026-12-08T05:10:37Z",
+      "ciLastRunAt": "2026-12-09T05:12:44Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -70,7 +70,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-13T17:02:48Z",
-      "daysSinceLastCommit": 55,
+      "daysSinceLastCommit": 56,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-01T00:43:56Z",
@@ -113,11 +113,11 @@
           "sentiment": "neutral"
         },
         "ciRecentFailureCount": {
-          "previous": 2,
+          "previous": 0,
           "current": 0,
-          "delta": -2,
-          "direction": "down",
-          "sentiment": "good"
+          "delta": 0,
+          "direction": "stable",
+          "sentiment": "neutral"
         }
       }
     },
@@ -130,7 +130,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-08-03T17:00:52Z",
-      "daysSinceLastCommit": 126,
+      "daysSinceLastCommit": 127,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-07-01T19:35:09Z",
@@ -189,11 +189,11 @@
       "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai",
       "exists": true,
       "health": "green",
-      "lastCommitDate": "2026-12-02T16:39:31Z",
-      "daysSinceLastCommit": 5,
+      "lastCommitDate": "2026-12-08T10:26:47Z",
+      "daysSinceLastCommit": 0,
       "contributorCount": 8,
       "ciLastRunStatus": "action_required",
-      "ciLastRunAt": "2026-12-07T22:16:38Z",
+      "ciLastRunAt": "2026-12-08T21:58:46Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -207,7 +207,7 @@
       ],
       "failedRuns": [],
       "openIssueCount": 0,
-      "openHumanPRCount": 7,
+      "openHumanPRCount": 10,
       "needsReviewPRCount": 0,
       "releaseCount": 0,
       "latestRelease": null,
@@ -250,7 +250,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-06-08T11:05:16Z",
-      "daysSinceLastCommit": 182,
+      "daysSinceLastCommit": 183,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-06-08T11:05:18Z",
@@ -310,7 +310,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-04-13T11:43:50Z",
-      "daysSinceLastCommit": 238,
+      "daysSinceLastCommit": 239,
       "contributorCount": 2,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-04-13T11:43:52Z",
@@ -370,7 +370,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-11-18T22:15:37Z",
-      "daysSinceLastCommit": 19,
+      "daysSinceLastCommit": 20,
       "contributorCount": 6,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-12-07T06:36:34Z",
@@ -430,7 +430,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-12-06T23:07:50Z",
-      "daysSinceLastCommit": 1,
+      "daysSinceLastCommit": 2,
       "contributorCount": 5,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-06T23:07:53Z",
@@ -438,10 +438,10 @@
       "ciRecentFailureCount": 19,
       "ciFailuresByDay": [
         0,
-        0,
         5,
         1,
         13,
+        0,
         0,
         0
       ],
@@ -605,7 +605,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-02T12:18:30Z",
-      "daysSinceLastCommit": 66,
+      "daysSinceLastCommit": 67,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-01T00:10:16Z",
@@ -648,11 +648,11 @@
           "sentiment": "bad"
         },
         "ciRecentFailureCount": {
-          "previous": 2,
+          "previous": 0,
           "current": 0,
-          "delta": -2,
-          "direction": "down",
-          "sentiment": "good"
+          "delta": 0,
+          "direction": "stable",
+          "sentiment": "neutral"
         }
       }
     },
@@ -663,107 +663,45 @@
       "repo": "facis-zero-trust-demonstrator",
       "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator",
       "exists": true,
-      "health": "red",
+      "health": "yellow",
       "lastCommitDate": "2026-11-30T12:47:23Z",
-      "daysSinceLastCommit": 7,
+      "daysSinceLastCommit": 8,
       "contributorCount": 8,
-      "ciLastRunStatus": "failure",
-      "ciLastRunAt": "2026-12-07T13:50:05Z",
-      "currentlyFailingWorkflows": [
-        "Eclipse Dash licence scan (Go)"
-      ],
-      "ciRecentFailureCount": 13,
+      "ciLastRunStatus": "success",
+      "ciLastRunAt": "2026-12-08T18:19:24Z",
+      "currentlyFailingWorkflows": [],
+      "ciRecentFailureCount": 3,
       "ciFailuresByDay": [
         0,
-        4,
-        4,
         0,
         0,
-        5,
+        0,
+        0,
+        3,
         0
       ],
       "failedRuns": [
         {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "dash/pr-68",
-          "date": "2026-12-07T13:50:05Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47834888979"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "dash/pr-17",
-          "date": "2026-12-07T13:47:48Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47834474495"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "dash/pr-75",
-          "date": "2026-12-07T13:45:42Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47834082131"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "dash/pr-72",
-          "date": "2026-12-07T13:43:58Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47833752202"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "dash/pr-62",
-          "date": "2026-12-07T13:42:36Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47833509802"
+          "workflowName": "CI",
+          "branch": "feat/policy-puller-lane",
+          "date": "2026-12-08T18:03:48Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/48125694615"
         },
         {
           "workflowName": "CI",
-          "branch": "plane-separation-reachability",
-          "date": "2026-12-04T23:12:50Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47444868667"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "plane-separation-reachability",
-          "date": "2026-12-04T23:12:50Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47444868565"
+          "branch": "opsx/composition-participant-hop",
+          "date": "2026-12-08T17:52:32Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/48123478697"
         },
         {
           "workflowName": "CI",
-          "branch": "opsx/ionos-ambient-mesh",
-          "date": "2026-12-04T19:30:32Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47409011679"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "opsx/ionos-ambient-mesh",
-          "date": "2026-12-04T19:30:31Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47409010844"
-        },
-        {
-          "workflowName": "CI",
-          "branch": "feat/ocm-wallet",
-          "date": "2026-12-03T19:12:56Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47182495598"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "feat/ocm-wallet",
-          "date": "2026-12-03T19:12:56Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47182494287"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "feat/release-artefact-set",
-          "date": "2026-12-03T16:52:04Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47155693194"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "feat/train-two-zones",
-          "date": "2026-12-03T11:35:18Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/47097367440"
+          "branch": "opsx/atls-gateway-interface",
+          "date": "2026-12-08T17:52:30Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/48123473002"
         }
       ],
       "openIssueCount": 0,
-      "openHumanPRCount": 28,
+      "openHumanPRCount": 30,
       "needsReviewPRCount": 3,
       "releaseCount": 0,
       "latestRelease": null,
@@ -789,11 +727,11 @@
           "sentiment": "neutral"
         },
         "ciRecentFailureCount": {
-          "previous": 8,
-          "current": 13,
-          "delta": 5,
-          "direction": "up",
-          "sentiment": "bad"
+          "previous": 13,
+          "current": 3,
+          "delta": -10,
+          "direction": "down",
+          "sentiment": "good"
         }
       }
     }
