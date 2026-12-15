@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T05:14:40.764013+00:00",
+  "generatedAt": "2026-12-15T05:14:01.852019+00:00",
   "repos": [
     {
       "key": "root",
@@ -9,11 +9,11 @@
       "url": "https://github.com/eclipse-xfsc/facis",
       "exists": true,
       "health": "green",
-      "lastCommitDate": "2026-12-13T05:12:22Z",
-      "daysSinceLastCommit": 1,
+      "lastCommitDate": "2026-12-15T04:04:11Z",
+      "daysSinceLastCommit": 0,
       "contributorCount": 11,
       "ciLastRunStatus": "pending",
-      "ciLastRunAt": "2026-12-14T05:13:57Z",
+      "ciLastRunAt": "2026-12-15T05:13:15Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -70,7 +70,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-13T17:02:48Z",
-      "daysSinceLastCommit": 61,
+      "daysSinceLastCommit": 62,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-01T00:43:56Z",
@@ -130,7 +130,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-08-03T17:00:52Z",
-      "daysSinceLastCommit": 132,
+      "daysSinceLastCommit": 133,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-07-01T19:35:09Z",
@@ -188,34 +188,90 @@
       "repo": "facis-fap-iot-ai",
       "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai",
       "exists": true,
-      "health": "green",
+      "health": "red",
       "lastCommitDate": "2026-12-08T10:26:47Z",
-      "daysSinceLastCommit": 5,
+      "daysSinceLastCommit": 6,
       "contributorCount": 8,
-      "ciLastRunStatus": "success",
-      "ciLastRunAt": "2026-12-11T16:21:31Z",
-      "currentlyFailingWorkflows": [],
-      "ciRecentFailureCount": 1,
+      "ciLastRunStatus": "failure",
+      "ciLastRunAt": "2026-12-14T21:22:18Z",
+      "currentlyFailingWorkflows": [
+        "CI"
+      ],
+      "ciRecentFailureCount": 10,
       "ciFailuresByDay": [
         0,
         0,
         0,
-        1,
         0,
         0,
+        10,
         0
       ],
       "failedRuns": [
         {
           "workflowName": "CI",
-          "branch": "icam/wallet-interop",
-          "date": "2026-12-11T16:17:27Z",
-          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/48823252135"
+          "branch": "feature/credential-admin",
+          "date": "2026-12-14T21:22:18Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49396033995"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "icam/platform-secrets",
+          "date": "2026-12-14T20:44:32Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49388415358"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "feature/icam-flow-d",
+          "date": "2026-12-14T20:35:04Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49386529470"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "icam/negative-suite",
+          "date": "2026-12-14T20:11:17Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49381674492"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "icam/chart-external-secrets",
+          "date": "2026-12-14T19:12:40Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49369688594"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "icam/negative-suite",
+          "date": "2026-12-14T19:12:40Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49369688105"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "icam/negative-suite-flow-d",
+          "date": "2026-12-14T19:12:40Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49369687198"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "icam/platform-secrets",
+          "date": "2026-12-14T19:12:39Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49369683707"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "fix/tc-sso-001-nifi-superset-icam-login",
+          "date": "2026-12-14T18:27:45Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49360448328"
+        },
+        {
+          "workflowName": "CI",
+          "branch": "fix/nfr-icam-02-vp-verify-load-test",
+          "date": "2026-12-14T18:27:24Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49360375728"
         }
       ],
       "openIssueCount": 0,
-      "openHumanPRCount": 13,
-      "needsReviewPRCount": 1,
+      "openHumanPRCount": 16,
+      "needsReviewPRCount": 0,
       "releaseCount": 0,
       "latestRelease": null,
       "governanceScore": 3,
@@ -241,9 +297,9 @@
         },
         "ciRecentFailureCount": {
           "previous": 1,
-          "current": 1,
-          "delta": 0,
-          "direction": "stable",
+          "current": 10,
+          "delta": 9,
+          "direction": "up",
           "sentiment": "bad"
         }
       }
@@ -257,7 +313,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-06-08T11:05:16Z",
-      "daysSinceLastCommit": 188,
+      "daysSinceLastCommit": 189,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-06-08T11:05:18Z",
@@ -317,7 +373,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-04-13T11:43:50Z",
-      "daysSinceLastCommit": 244,
+      "daysSinceLastCommit": 245,
       "contributorCount": 2,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-04-13T11:43:52Z",
@@ -377,10 +433,10 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-11-18T22:15:37Z",
-      "daysSinceLastCommit": 25,
+      "daysSinceLastCommit": 26,
       "contributorCount": 6,
       "ciLastRunStatus": "success",
-      "ciLastRunAt": "2026-12-07T06:36:34Z",
+      "ciLastRunAt": "2026-12-14T06:42:57Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -437,7 +493,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-12-06T23:07:50Z",
-      "daysSinceLastCommit": 7,
+      "daysSinceLastCommit": 8,
       "contributorCount": 5,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-06T23:07:53Z",
@@ -480,11 +536,11 @@
           "sentiment": "neutral"
         },
         "ciRecentFailureCount": {
-          "previous": 13,
+          "previous": 0,
           "current": 0,
-          "delta": -13,
-          "direction": "down",
-          "sentiment": "good"
+          "delta": 0,
+          "direction": "stable",
+          "sentiment": "neutral"
         }
       }
     },
@@ -497,7 +553,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-02T12:18:30Z",
-      "daysSinceLastCommit": 72,
+      "daysSinceLastCommit": 73,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-01T00:10:16Z",
@@ -555,34 +611,36 @@
       "repo": "facis-zero-trust-demonstrator",
       "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator",
       "exists": true,
-      "health": "green",
-      "lastCommitDate": "2026-12-11T14:28:50Z",
-      "daysSinceLastCommit": 2,
+      "health": "red",
+      "lastCommitDate": "2026-12-14T16:49:35Z",
+      "daysSinceLastCommit": 0,
       "contributorCount": 8,
-      "ciLastRunStatus": "success",
-      "ciLastRunAt": "2026-12-13T00:51:23Z",
-      "currentlyFailingWorkflows": [],
+      "ciLastRunStatus": "failure",
+      "ciLastRunAt": "2026-12-14T21:29:01Z",
+      "currentlyFailingWorkflows": [
+        "CI"
+      ],
       "ciRecentFailureCount": 1,
       "ciFailuresByDay": [
         0,
         0,
         0,
         0,
-        1,
         0,
+        1,
         0
       ],
       "failedRuns": [
         {
-          "workflowName": "Attested-channel gateway",
+          "workflowName": "CI",
           "branch": "sync/daily",
-          "date": "2026-12-12T21:42:09Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/49029884322"
+          "date": "2026-12-14T21:29:01Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/49397390890"
         }
       ],
       "openIssueCount": 0,
-      "openHumanPRCount": 27,
-      "needsReviewPRCount": 7,
+      "openHumanPRCount": 20,
+      "needsReviewPRCount": 5,
       "releaseCount": 0,
       "latestRelease": null,
       "governanceScore": 3,
