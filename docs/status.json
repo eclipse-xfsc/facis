@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T05:09:54.123186+00:00",
+  "generatedAt": "2026-12-18T05:09:29.616137+00:00",
   "repos": [
     {
       "key": "root",
@@ -9,11 +9,11 @@
       "url": "https://github.com/eclipse-xfsc/facis",
       "exists": true,
       "health": "green",
-      "lastCommitDate": "2026-12-17T04:03:37Z",
+      "lastCommitDate": "2026-12-18T04:03:19Z",
       "daysSinceLastCommit": 0,
       "contributorCount": 11,
       "ciLastRunStatus": "pending",
-      "ciLastRunAt": "2026-12-17T05:09:07Z",
+      "ciLastRunAt": "2026-12-18T05:08:38Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -70,7 +70,7 @@
       "exists": true,
       "health": "yellow",
       "lastCommitDate": "2026-12-16T14:28:22Z",
-      "daysSinceLastCommit": 0,
+      "daysSinceLastCommit": 1,
       "contributorCount": 13,
       "ciLastRunStatus": null,
       "ciLastRunAt": null,
@@ -130,7 +130,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-08-03T17:00:52Z",
-      "daysSinceLastCommit": 135,
+      "daysSinceLastCommit": 136,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-07-01T19:35:09Z",
@@ -188,13 +188,15 @@
       "repo": "facis-fap-iot-ai",
       "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai",
       "exists": true,
-      "health": "green",
-      "lastCommitDate": "2026-12-16T19:26:43Z",
+      "health": "red",
+      "lastCommitDate": "2026-12-17T17:09:03Z",
       "daysSinceLastCommit": 0,
-      "contributorCount": 8,
+      "contributorCount": 9,
       "ciLastRunStatus": "success",
-      "ciLastRunAt": "2026-12-16T19:53:17Z",
-      "currentlyFailingWorkflows": [],
+      "ciLastRunAt": "2026-12-17T17:09:07Z",
+      "currentlyFailingWorkflows": [
+        "CI"
+      ],
       "ciRecentFailureCount": 1,
       "ciFailuresByDay": [
         0,
@@ -208,13 +210,13 @@
       "failedRuns": [
         {
           "workflowName": "CI",
-          "branch": "feature/qa-local-evidence",
-          "date": "2026-12-16T19:50:57Z",
-          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/49889466348"
+          "branch": "main",
+          "date": "2026-12-17T17:09:07Z",
+          "url": "https://github.com/eclipse-xfsc/facis-fap-iot-ai/actions/runs/50110008841"
         }
       ],
       "openIssueCount": 0,
-      "openHumanPRCount": 15,
+      "openHumanPRCount": 3,
       "needsReviewPRCount": 0,
       "releaseCount": 0,
       "latestRelease": null,
@@ -227,10 +229,10 @@
       "trends": {
         "contributorCount": {
           "previous": 8,
-          "current": 8,
-          "delta": 0,
-          "direction": "stable",
-          "sentiment": "neutral"
+          "current": 9,
+          "delta": 1,
+          "direction": "up",
+          "sentiment": "good"
         },
         "openIssueCount": {
           "previous": 0,
@@ -240,11 +242,11 @@
           "sentiment": "neutral"
         },
         "ciRecentFailureCount": {
-          "previous": 10,
+          "previous": 1,
           "current": 1,
-          "delta": -9,
-          "direction": "down",
-          "sentiment": "good"
+          "delta": 0,
+          "direction": "stable",
+          "sentiment": "bad"
         }
       }
     },
@@ -257,7 +259,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-06-08T11:05:16Z",
-      "daysSinceLastCommit": 191,
+      "daysSinceLastCommit": 192,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-06-08T11:05:18Z",
@@ -317,7 +319,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-04-13T11:43:50Z",
-      "daysSinceLastCommit": 247,
+      "daysSinceLastCommit": 248,
       "contributorCount": 2,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-04-13T11:43:52Z",
@@ -377,7 +379,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-11-18T22:15:37Z",
-      "daysSinceLastCommit": 28,
+      "daysSinceLastCommit": 29,
       "contributorCount": 6,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-12-14T06:42:57Z",
@@ -437,7 +439,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-12-06T23:07:50Z",
-      "daysSinceLastCommit": 10,
+      "daysSinceLastCommit": 11,
       "contributorCount": 5,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-06T23:07:53Z",
@@ -497,7 +499,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-02T12:18:30Z",
-      "daysSinceLastCommit": 75,
+      "daysSinceLastCommit": 76,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-01T00:10:16Z",
@@ -556,61 +558,54 @@
       "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator",
       "exists": true,
       "health": "red",
-      "lastCommitDate": "2026-12-15T12:35:41Z",
-      "daysSinceLastCommit": 1,
+      "lastCommitDate": "2026-12-17T22:12:32Z",
+      "daysSinceLastCommit": 0,
       "contributorCount": 8,
       "ciLastRunStatus": "failure",
-      "ciLastRunAt": "2026-12-17T00:26:41Z",
+      "ciLastRunAt": "2026-12-18T01:44:37Z",
       "currentlyFailingWorkflows": [
         "CI",
-        "TSA policy",
-        "Eclipse Dash licence scan (Go)"
+        "Attested-channel gateway"
       ],
-      "ciRecentFailureCount": 5,
+      "ciRecentFailureCount": 4,
       "ciFailuresByDay": [
         0,
         0,
         0,
         0,
         0,
-        2,
-        3
+        0,
+        4
       ],
       "failedRuns": [
         {
           "workflowName": "CI",
           "branch": "sync/daily",
-          "date": "2026-12-17T00:26:41Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/49941348582"
+          "date": "2026-12-18T01:44:37Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/50203677219"
         },
         {
-          "workflowName": "TSA policy",
+          "workflowName": "Attested-channel gateway",
           "branch": "sync/daily",
-          "date": "2026-12-17T00:26:41Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/49941348273"
-        },
-        {
-          "workflowName": "Eclipse Dash licence scan (Go)",
-          "branch": "sync/daily",
-          "date": "2026-12-17T00:26:41Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/49941347989"
-        },
-        {
-          "workflowName": "CI",
-          "branch": "dec/main-tspa-scan-exception",
-          "date": "2026-12-16T23:58:19Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/49936733105"
+          "date": "2026-12-18T01:44:37Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/50203676621"
         },
         {
           "workflowName": "CI",
           "branch": "sync/daily",
-          "date": "2026-12-16T23:37:44Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/49933415104"
+          "date": "2026-12-18T01:32:00Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/50201906066"
+        },
+        {
+          "workflowName": "Attested-channel gateway",
+          "branch": "sync/daily",
+          "date": "2026-12-18T01:31:59Z",
+          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/50201905477"
         }
       ],
       "openIssueCount": 0,
-      "openHumanPRCount": 15,
-      "needsReviewPRCount": 5,
+      "openHumanPRCount": 7,
+      "needsReviewPRCount": 1,
       "releaseCount": 0,
       "latestRelease": null,
       "governanceScore": 3,
@@ -635,11 +630,11 @@
           "sentiment": "neutral"
         },
         "ciRecentFailureCount": {
-          "previous": 0,
-          "current": 5,
-          "delta": 5,
-          "direction": "up",
-          "sentiment": "bad"
+          "previous": 5,
+          "current": 4,
+          "delta": -1,
+          "direction": "down",
+          "sentiment": "good"
         }
       }
     }
