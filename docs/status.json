@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T05:10:15.720872+00:00",
+  "generatedAt": "2026-12-26T05:09:27.062248+00:00",
   "repos": [
     {
       "key": "root",
@@ -9,11 +9,11 @@
       "url": "https://github.com/eclipse-xfsc/facis",
       "exists": true,
       "health": "green",
-      "lastCommitDate": "2026-12-24T05:10:19Z",
+      "lastCommitDate": "2026-12-25T05:10:16Z",
       "daysSinceLastCommit": 0,
       "contributorCount": 11,
       "ciLastRunStatus": "pending",
-      "ciLastRunAt": "2026-12-25T05:09:29Z",
+      "ciLastRunAt": "2026-12-26T05:08:39Z",
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -70,7 +70,7 @@
       "exists": true,
       "health": "yellow",
       "lastCommitDate": "2026-12-16T14:28:22Z",
-      "daysSinceLastCommit": 8,
+      "daysSinceLastCommit": 9,
       "contributorCount": 13,
       "ciLastRunStatus": null,
       "ciLastRunAt": null,
@@ -130,7 +130,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-08-03T17:00:52Z",
-      "daysSinceLastCommit": 143,
+      "daysSinceLastCommit": 144,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-07-01T19:35:09Z",
@@ -190,7 +190,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-12-23T16:49:53Z",
-      "daysSinceLastCommit": 1,
+      "daysSinceLastCommit": 2,
       "contributorCount": 9,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-12-24T08:44:08Z",
@@ -250,7 +250,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-06-08T11:05:16Z",
-      "daysSinceLastCommit": 199,
+      "daysSinceLastCommit": 200,
       "contributorCount": 4,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-06-08T11:05:18Z",
@@ -308,12 +308,12 @@
       "repo": "facis-poc-federation-aviation",
       "url": "https://github.com/eclipse-xfsc/facis-poc-federation-aviation",
       "exists": true,
-      "health": "green",
+      "health": "yellow",
       "lastCommitDate": "2026-04-13T11:43:50Z",
-      "daysSinceLastCommit": 255,
+      "daysSinceLastCommit": 256,
       "contributorCount": 2,
-      "ciLastRunStatus": "success",
-      "ciLastRunAt": "2026-04-13T11:43:52Z",
+      "ciLastRunStatus": null,
+      "ciLastRunAt": null,
       "currentlyFailingWorkflows": [],
       "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
@@ -370,7 +370,7 @@
       "exists": true,
       "health": "green",
       "lastCommitDate": "2026-11-18T22:15:37Z",
-      "daysSinceLastCommit": 36,
+      "daysSinceLastCommit": 37,
       "contributorCount": 6,
       "ciLastRunStatus": "success",
       "ciLastRunAt": "2026-12-21T06:32:28Z",
@@ -430,7 +430,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-12-06T23:07:50Z",
-      "daysSinceLastCommit": 18,
+      "daysSinceLastCommit": 19,
       "contributorCount": 5,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-06T23:07:53Z",
@@ -490,7 +490,7 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-10-02T12:18:30Z",
-      "daysSinceLastCommit": 83,
+      "daysSinceLastCommit": 84,
       "contributorCount": 13,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-01T00:10:16Z",
@@ -550,14 +550,14 @@
       "exists": true,
       "health": "red",
       "lastCommitDate": "2026-12-18T10:32:32Z",
-      "daysSinceLastCommit": 6,
+      "daysSinceLastCommit": 7,
       "contributorCount": 8,
       "ciLastRunStatus": "failure",
       "ciLastRunAt": "2026-12-18T11:31:45Z",
       "currentlyFailingWorkflows": [],
-      "ciRecentFailureCount": 2,
+      "ciRecentFailureCount": 0,
       "ciFailuresByDay": [
-        2,
+        0,
         0,
         0,
         0,
@@ -565,20 +565,7 @@
         0,
         0
       ],
-      "failedRuns": [
-        {
-          "workflowName": "CI",
-          "branch": "sync/daily",
-          "date": "2026-12-18T11:31:45Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/50286382700"
-        },
-        {
-          "workflowName": "Attested-channel gateway",
-          "branch": "sync/daily",
-          "date": "2026-12-18T11:31:45Z",
-          "url": "https://github.com/eclipse-xfsc/facis-zero-trust-demonstrator/actions/runs/50286382135"
-        }
-      ],
+      "failedRuns": [],
       "openIssueCount": 0,
       "openHumanPRCount": 1,
       "needsReviewPRCount": 0,
@@ -607,10 +594,10 @@
         },
         "ciRecentFailureCount": {
           "previous": 2,
-          "current": 2,
-          "delta": 0,
-          "direction": "stable",
-          "sentiment": "bad"
+          "current": 0,
+          "delta": -2,
+          "direction": "down",
+          "sentiment": "good"
         }
       }
     }
